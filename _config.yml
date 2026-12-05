@@ -35,3 +35,6 @@ collections:
   nursery-rhymes:
     output: true
     permalink: /nursery-rhymes/:path/
+  diy:
+    output: true
+    permalink: /diy/:path/

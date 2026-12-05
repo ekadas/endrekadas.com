@@ -10,3 +10,4 @@ This is my personal website, for things I want to access easily or share, like:
 * [Recommendations](/recommendations)
 * <a href="https://rikiki.endrekadas.com" target="_blank">Rikiki</a>
 * [Nursery rhymes](/nursery-rhymes)
+* [DIY](/diy)
