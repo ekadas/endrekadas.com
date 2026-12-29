@@ -6,20 +6,20 @@ title: Tuscan chicken
 From [Mary Berry](https://www.bbc.co.uk/food/recipes/tuscan_chicken_85727).
 
 ## Ingredients
-* 6 large skinless chicken thighs, bone in (see tip): 6 large skinless chicken thighs, bone in (see tip)
-* 2 tbsp plain flour: 2 tbsp plain flour
-* 2 tsp paprika: 2 tsp paprika
-* 2 tbsp olive or sunflower oil: 2 tbsp olive or sunflower oil
-* 1 large onion, finely chopped: 1 large onion, finely chopped
-* 1 large red pepper, deseeded and finely chopped: 1 large red pepper, deseeded and finely chopped
-* 2 garlic cloves, crushed: 2 garlic cloves, crushed
-* 2 tsp tomato purée: 2 tsp tomato purée
-* 30g/1oz sun-blushed tomatoes, chopped: 30g/1oz sun-blushed tomatoes, chopped
-* 150ml/¼ pint white wine: 150ml/¼ pint white wine
-* 150ml/¼ pint chicken stock: 150ml/¼ pint chicken stock
-* 150ml/¼ pint pouring double cream: 150ml/¼ pint pouring double cream
-* 150g/5½oz baby spinach: 150g/5½oz baby spinach
-* 55g/2oz Parmesan, grated: 55g/2oz Parmesan, grated
+* 6 large skinless chicken thighs, bone in
+* 2 tbsp plain flour
+* 2 tsp paprika
+* 2 tbsp olive or sunflower oil
+* 1 large onion, finely chopped
+* 1 large red pepper, deseeded and finely chopped
+* 2 garlic cloves, crushed
+* 2 tsp tomato purée
+* 30g/1oz sun-blushed tomatoes, chopped
+* 150ml/¼ pint white wine
+* 150ml/¼ pint chicken stock
+* 150ml/¼ pint pouring double cream
+* 150g/5½oz baby spinach
+* 55g/2oz Parmesan, grated
 * salt and freshly ground black pepper
 
 ## Directions
